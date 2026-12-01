@@ -3,7 +3,7 @@
 # AWS Three-Tier High Availability Web Architecture  
 ### Arquitectura Web de Tres Capas de Alta Disponibilidad en AWS
 
-**[🇺🇸 English Version](#-english-version) | [🇪🇸 Versión en Español](#-versión-en-español)**
+**[🇺🇸 English Version](#-english-version) | [🇪🇸 Versión en Español](traducir desde el navegador)**
 
 </div>
 
